@@ -8,7 +8,7 @@
 
 # Verify Hydra
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%235865f2" width="22" align="absmiddle"> Next-Generation Discord Verification System
+### <img src="https://hylab.vercel.app/api/icons/shield-check?color=5865f2&size=32" width="22" align="absmiddle"> Next-Generation Discord Verification System
 
 **Enterprise-grade security. Decentralized architecture. Zero callback servers.**
 
@@ -22,7 +22,7 @@
 
 </div>
 
-## <img src="https://api.iconify.design/lucide:list.svg?color=%235865f2" width="22" align="absmiddle"> Table of Contents
+## <img src="https://hylab.vercel.app/api/icons/list?color=5865f2&size=32" width="22" align="absmiddle"> Table of Contents
 
 - [Overview](#-overview)
 - [Why Verify Hydra?](#-why-verify-hydra)
@@ -40,20 +40,20 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:info.svg?color=%235865f2" width="22" align="absmiddle"> Overview
+## <img src="https://hylab.vercel.app/api/icons/info?color=5865f2&size=32" width="22" align="absmiddle"> Overview
 
 **Verify Hydra** is a sophisticated, open-source Discord verification bot that protects your server from alt accounts, VPNs, and malicious bots using a **revolutionary pull-based architecture**.
 
 Unlike traditional verification systems that require incoming HTTP traffic and complex callback servers, Verify Hydra operates with **zero exposed endpoints** — the bot simply polls a Supabase database for verification status, making it:
 
-<img src="https://api.iconify.design/lucide:file-text.svg?color=%235865f2" width="18" align="absmiddle"> **Simple to Deploy** — No port forwarding, no firewalls, no Docker headaches  
-<img src="https://api.iconify.design/lucide:zap.svg?color=%235865f2" width="18" align="absmiddle"> **Impossible to DDoS** — No callback servers to attack  
-<img src="https://api.iconify.design/lucide:lock.svg?color=%235865f2" width="18" align="absmiddle"> **Cryptographically Secure** — Token-based verification with expiry  
-<img src="https://api.iconify.design/lucide:layers.svg?color=%235865f2" width="18" align="absmiddle"> **Scalable** — One instance, unlimited servers  
+<img src="https://hylab.vercel.app/api/icons/file-text?color=5865f2&size=32" width="18" align="absmiddle"> **Simple to Deploy** — No port forwarding, no firewalls, no Docker headaches  
+<img src="https://hylab.vercel.app/api/icons/zap?color=5865f2&size=32" width="18" align="absmiddle"> **Impossible to DDoS** — No callback servers to attack  
+<img src="https://hylab.vercel.app/api/icons/lock?color=5865f2&size=32" width="18" align="absmiddle"> **Cryptographically Secure** — Token-based verification with expiry  
+<img src="https://hylab.vercel.app/api/icons/layers?color=5865f2&size=32" width="18" align="absmiddle"> **Scalable** — One instance, unlimited servers  
 
 ---
 
-## <img src="https://api.iconify.design/lucide:star.svg?color=%235865f2" width="22" align="absmiddle"> Why Verify Hydra?
+## <img src="https://hylab.vercel.app/api/icons/star?color=5865f2&size=32" width="22" align="absmiddle"> Why Verify Hydra?
 
 | Problem | Traditional Solution | Verify Hydra |
 |---------|---------------------|--------------|
@@ -66,7 +66,7 @@ Unlike traditional verification systems that require incoming HTTP traffic and c
 
 ---
 
-## <img src="https://api.iconify.design/lucide:workflow.svg?color=%235865f2" width="22" align="absmiddle"> Architecture
+## <img src="https://hylab.vercel.app/api/icons/workflow?color=5865f2&size=32" width="22" align="absmiddle"> Architecture
 
 ```
 ┌─────────────┐          ┌──────────────┐          ┌────────────────┐
@@ -100,30 +100,30 @@ User joins → Bot auto-quarantines → User clicks link → Solves captcha → 
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%235865f2" width="22" align="absmiddle"> Features
+## <img src="https://hylab.vercel.app/api/icons/sparkles?color=5865f2&size=32" width="22" align="absmiddle"> Features
 
-### <img src="https://api.iconify.design/lucide:shield-check.svg?color=%235865f2" width="20" align="absmiddle"> Security
+### <img src="https://hylab.vercel.app/api/icons/shield-check?color=5865f2&size=32" width="20" align="absmiddle"> Security
 - **Dual-Layer Captcha** — hCaptcha + SVG image verification for maximum protection
 - **Token Expiry** — Verification links auto-expire in 5 minutes
 - **Role Hierarchy Safety** — Bot validates permission hierarchy before assigning roles
 - **Anti-Bypass** — New members auto-quarantine on join
 - **Cryptographic Tokens** — Unpredictable, secure verification tokens
 
-### <img src="https://api.iconify.design/lucide:zap.svg?color=%235865f2" width="20" align="absmiddle"> Performance & Scale
+### <img src="https://hylab.vercel.app/api/icons/zap?color=5865f2&size=32" width="20" align="absmiddle"> Performance & Scale
 - **Edge-Hosted Captcha** — Cloudflare global CDN for <100ms response times
 - **Pull Architecture** — Zero incoming connections, no DDoS surface
 - **Multi-Server** — One bot instance handles unlimited servers simultaneously
 - **Zero Dependencies** — Worker uses only native `fetch()`, no npm bloat
 - **Instant Deployment** — Deploy to production in seconds
 
-### <img src="https://api.iconify.design/lucide:sliders.svg?color=%235865f2" width="20" align="absmiddle"> Configuration
+### <img src="https://hylab.vercel.app/api/icons/sliders?color=5865f2&size=32" width="20" align="absmiddle"> Configuration
 - **Slash Commands** — Modern Discord UI with `/panel` and `/setup`
 - **Per-Server Config** — Different roles and settings per guild
 - **Flexible Security Levels** — Choose your captcha intensity
 - **Customizable Pages** — Edit verification UI directly in worker code
 - **Auto-Setup** — Control panel creates itself when bot joins
 
-### <img src="https://api.iconify.design/lucide:user-check.svg?color=%235865f2" width="20" align="absmiddle"> User Experience
+### <img src="https://hylab.vercel.app/api/icons/user-check?color=5865f2&size=32" width="20" align="absmiddle"> User Experience
 - **Obsidian UI** — Beautiful dark/light theme with Components V2
 - **Fast Verification** — Complete process in <20 seconds
 - **Clear Feedback** — Real-time status updates
@@ -132,7 +132,7 @@ User joins → Bot auto-quarantines → User clicks link → Solves captcha → 
 
 ---
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%235865f2" width="22" align="absmiddle"> Tech Stack
+## <img src="https://hylab.vercel.app/api/icons/cpu?color=5865f2&size=32" width="22" align="absmiddle"> Tech Stack
 
 | Layer | Technology | Purpose | Why? |
 |-------|-----------|---------|------|
@@ -145,7 +145,7 @@ User joins → Bot auto-quarantines → User clicks link → Solves captcha → 
 
 ---
 
-## <img src="https://api.iconify.design/lucide:download.svg?color=%235865f2" width="22" align="absmiddle"> Installation
+## <img src="https://hylab.vercel.app/api/icons/download?color=5865f2&size=32" width="22" align="absmiddle"> Installation
 
 ### Prerequisites
 
@@ -277,7 +277,7 @@ npm start
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sliders.svg?color=%235865f2" width="22" align="absmiddle"> Configuration
+## <img src="https://hylab.vercel.app/api/icons/sliders?color=5865f2&size=32" width="22" align="absmiddle"> Configuration
 
 ### Automatic Setup
 
@@ -305,7 +305,7 @@ Access: **Server Administrator only**
 
 ---
 
-## <img src="https://api.iconify.design/lucide:shield-check.svg?color=%235865f2" width="22" align="absmiddle"> Security Levels
+## <img src="https://hylab.vercel.app/api/icons/shield-check?color=5865f2&size=32" width="22" align="absmiddle"> Security Levels
 
 Choose your security level based on your server's needs:
 
@@ -323,7 +323,7 @@ Small Server → image-captcha → Medium Growth → hcaptcha → High Targets �
 
 ---
 
-## <img src="https://api.iconify.design/lucide:terminal.svg?color=%235865f2" width="22" align="absmiddle"> Commands
+## <img src="https://hylab.vercel.app/api/icons/terminal?color=5865f2&size=32" width="22" align="absmiddle"> Commands
 
 ### User Commands
 
@@ -347,7 +347,7 @@ Small Server → image-captcha → Medium Growth → hcaptcha → High Targets �
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder.svg?color=%235865f2" width="22" align="absmiddle"> Project Structure
+## <img src="https://hylab.vercel.app/api/icons/folder?color=5865f2&size=32" width="22" align="absmiddle"> Project Structure
 
 ```
 VerifyHydra/
@@ -391,7 +391,7 @@ VerifyHydra/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:key.svg?color=%235865f2" width="22" align="absmiddle"> Environment Variables
+## <img src="https://hylab.vercel.app/api/icons/key?color=5865f2&size=32" width="22" align="absmiddle"> Environment Variables
 
 ### Bot (.env)
 
@@ -426,7 +426,7 @@ npx wrangler secret put HCAPTCHA_SECRET
 
 ---
 
-## <img src="https://api.iconify.design/lucide:code.svg?color=%235865f2" width="22" align="absmiddle"> Advanced
+## <img src="https://hylab.vercel.app/api/icons/code?color=5865f2&size=32" width="22" align="absmiddle"> Advanced
 
 ### Custom Verification Page
 
@@ -474,7 +474,7 @@ WHERE active = true;
 
 ---
 
-## <img src="https://api.iconify.design/lucide:help-circle.svg?color=%235865f2" width="22" align="absmiddle"> FAQ
+## <img src="https://hylab.vercel.app/api/icons/help-circle?color=5865f2&size=32" width="22" align="absmiddle"> FAQ
 
 ### Can I skip hCaptcha?
 
@@ -507,7 +507,7 @@ WHERE active = true;
 
 ---
 
-## <img src="https://api.iconify.design/lucide:alert-triangle.svg?color=%235865f2" width="22" align="absmiddle"> Troubleshooting
+## <img src="https://hylab.vercel.app/api/icons/alert-triangle?color=5865f2&size=32" width="22" align="absmiddle"> Troubleshooting
 
 ### Bot doesn't respond to commands
 
@@ -550,7 +550,7 @@ SELECT * FROM active_sessions WHERE token = 'xxx';
 
 ---
 
-## <img src="https://api.iconify.design/lucide:git-pull-request.svg?color=%235865f2" width="22" align="absmiddle"> Contributing
+## <img src="https://hylab.vercel.app/api/icons/git-pull-request?color=5865f2&size=32" width="22" align="absmiddle"> Contributing
 
 We'd love your contributions! Whether it's bug fixes, features, or documentation.
 
@@ -564,7 +564,7 @@ We'd love your contributions! Whether it's bug fixes, features, or documentation
 
 ---
 
-## <img src="https://api.iconify.design/lucide:file-text.svg?color=%235865f2" width="22" align="absmiddle"> License
+## <img src="https://hylab.vercel.app/api/icons/file-text?color=5865f2&size=32" width="22" align="absmiddle"> License
 
 Licensed under the **MIT License** — see [LICENSE](LICENSE) file for details.
 
